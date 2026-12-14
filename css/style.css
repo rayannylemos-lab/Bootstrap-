@@ -1,4 +1,3 @@
-
 body {
     margin: 0;
     color: #212529;
@@ -9,14 +8,29 @@ body {
 header {
     position: fixed;
     top: 0;
-    left: 0;
-    width: 100%;
+    left: 260px;
+    width: calc(100% - 260px);
     z-index: 1030;
+    transition: left 0.3s ease, width 0.3s ease;
 }
 
 header .navbar {
     background-color: #051327 !important;
     padding: 18px 0;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #00C8FF !important;
 }
 
 .hero {
@@ -209,20 +223,6 @@ header .navbar {
     background-color: #EAF2FF;
 }
 
-.navbar-brand {
-    font-size: 24px;
-    font-weight: bold;
-}
-
-.nav-link {
-    margin-left: 15px;
-    transition: color 0.3s ease;
-}
-
-.nav-link:hover {
-    color: #00C8FF !important;
-}
-
 .formularios {
     background-color: #EAF2FF;
     padding: 80px 0 !important;
@@ -328,6 +328,9 @@ header .navbar {
     }
 }
 
+#menu {
+    display: none;
+}
 
 .dashboard {
     background-color: #EAF2FF;
@@ -335,15 +338,12 @@ header .navbar {
 }
 
 .dashboard-layout {
-    display: grid;
-    grid-template-columns: 250px minmax(0, 1fr);
-    gap: 30px;
-    align-items: start;
+    display: block;
 }
 
 .dashboard-menu {
     position: fixed;
-    top: 80px;
+    top: 0;
     bottom: 0;
     left: 0;
     width: 250px;
@@ -352,7 +352,9 @@ header .navbar {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    z-index: 1020;
+    z-index: 1050;
+    transform: translateX(0);
+    transition: transform 0.3s ease;
 }
 
 .dashboard-menu h2 {
@@ -380,9 +382,75 @@ header .navbar {
     padding-top: 20px;
 }
 
-.dashboard-conteudo {
-    grid-column: 2;
+.botao-menu {
+    position: fixed;
+    top: 15px;
+    left: 265px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #164B8C;
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1100;
+    transition: left 0.3s ease, background-color 0.3s ease;
+}
+
+.botao-menu:hover {
+    background-color: #345477;
+}
+
+.botao-menu::after {
+    content: "×";
+    display: none;
+    font-size: 30px;
+}
+
+#menu:not(:checked) ~ .botao-menu i {
+    display: none;
+}
+
+#menu:not(:checked) ~ .botao-menu::after {
+    display: block;
+}
+
+#menu:checked ~ .dashboard-menu {
+    transform: translateX(-100%);
+}
+
+#menu:checked ~ .botao-menu {
+    left: 15px;
+}
+
+.pagina-conteudo {
     min-width: 0;
+    margin-left: 250px;
+    transition: margin-left 0.3s ease;
+}
+
+#menu:checked ~ .pagina-conteudo {
+    margin-left: 0;
+}
+
+header {
+    left: 250px;
+    width: calc(100% - 250px);
+    transition: left 0.3s ease, width 0.3s ease;
+}
+
+#menu:checked ~ .pagina-conteudo header {
+    left: 0;
+    width: 100%;
+}
+
+.dashboard-conteudo {
+    width: 100%;
+    min-width: 0;
+    margin-left: 0;
 }
 
 .dashboard-cabecalho {
@@ -451,16 +519,30 @@ header .navbar {
 }
 
 @media (max-width: 767.98px) {
-    .dashboard-layout {
-        grid-template-columns: 1fr;
-    }
-
     .dashboard-menu {
-        display: none;
+        width: 220px;
     }
 
-    .dashboard-conteudo {
-        grid-column: 1;
+    .botao-menu {
+        left: 230px;
+    }
+
+    .pagina-conteudo {
+        margin-left: 220px;
+    }
+
+    header {
+        left: 220px;
+        width: calc(100% - 220px);
+    }
+
+    #menu:checked ~ .pagina-conteudo {
+        margin-left: 0;
+    }
+
+    #menu:checked ~ .pagina-conteudo header {
+        left: 0;
+        width: 100%;
     }
 
     .dashboard-cabecalho {
@@ -474,12 +556,123 @@ header .navbar {
 }
 
 @media (min-width: 768px) and (max-width: 991.98px) {
-    .dashboard-layout {
-        grid-template-columns: 200px minmax(0, 1fr);
-        gap: 20px;
+
+    .hero {
+        padding-top: 170px;
+        padding-bottom: 60px;
     }
 
-    .dashboard-menu {
-        width: 200px;
+    .hero img {
+        width: 90%;
+        margin: 20px auto 0;
+        display: block;
     }
 }
+
+@media (max-width: 767.98px) {
+
+    .pagina-conteudo {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    header {
+        left: 0;
+        width: 100%;
+    }
+
+    #menu:checked ~ .pagina-conteudo {
+        margin-left: 0;
+    }
+
+    #menu:checked ~ .pagina-conteudo header {
+        left: 0;
+        width: 100%;
+    }
+
+    header .navbar {
+        padding: 8px 12px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .navbar-collapse {
+        padding: 10px 0;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        padding: 8px 0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 170px 15px 45px;
+    }
+
+    .hero .row {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero .row > [class*="col-"] {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+        margin-top: 25px;
+    }
+    .tabela .container {
+       max-width: 89%;
+       width: 89%;
+    }
+}
+
+@media (max-width: 991.98px) {
+
+    header .navbar {
+        padding: 5px 12px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .navbar-collapse {
+        padding: 4px 0;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 4px 0;
+        font-size: 14px;
+    }
+}
+
+#usuario:not(:placeholder-shown):valid {
+    border-color: #198754;
+}
+#usuario:not(:placeholder-shown):invalid {
+    border-color: #dc3545;
+}
+#codigo:not(:placeholder-shown):valid {
+    border-color: #198754;
+}
+
+#codigo:not(:placeholder-shown):invalid {
+    border-color: #dc3545;
+}
+

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -6,8 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CodeWave</title>
-  
-
 
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg/download.svg">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
@@ -17,584 +14,591 @@
 
 <body>
 
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-            <div class="container d-flex flex-column flex-lg-row align-items-lg-center">
+    <input type="checkbox" id="menu">
 
-                <a class="navbar-brand" href="#">
-                    CodeWave
-                </a>
+    <label for="menu" class="botao-menu" aria-label="Abrir ou fechar painel">
+        <i class="bi bi-list"></i>
+    </label>
 
-                <!-- Como não posso utilizar JavaScript neste projeto, deixei o menu sempre visível. Utilizei as classes responsivas
-                 do Bootstrap para organizar os links na vertical em celulares e na horizontal em telas maiores. -->
+    <aside class="dashboard-menu">
+        <div class="dashboard-menu-conteudo">
+            <h2>Painel</h2>
 
-                <div class="navbar-collapse collapse show d-block d-lg-flex">
-                    <ul class="navbar-nav ms-auto flex-column flex-lg-row">
-
-                        <li class="nav-item">
-                            <a class="nav-link active" href="#">Início</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#sobre">Sobre</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#servicos">Serviços</a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contato">Contato</a>
-                        </li>
-
-                    </ul>
-                </div>
-
-            </div>
-        </nav>
-    </header>
-
-    <section class="hero" id="sobre">
-        <div class="container">
-            <div class="row align-items-center">
-
-                <div class="col-lg-6 order-2 order-lg-1">
-                    <h1>Transforme suas ideias em realidade</h1>
-
-                    <p>
-                        Conheça nossas soluções e descubra novas possibilidades
-                        para desenvolver seus projetos.
-                    </p>
-
-                    <a href="#" class="btn btn-primary">Saiba mais</a>
-                    <a href="#" class="btn btn-outline-primary">Conheça nossos serviços</a>
-
-                    <p class="d-block d-sm-none mt-4">
-                        Você está acessando pelo celular.
-                    </p>
-
-                    <p class="d-none d-sm-block d-md-none mt-4">
-                        Você está acessando por uma tela pequena.
-                    </p>
-
-                    <p class="d-none d-md-block d-lg-none mt-4">
-                        Você está acessando por um tablet.
-                    </p>
-
-                    <p class="d-none d-lg-block mt-4">
-                        Você está acessando por uma tela grande.
-                    </p>
-                </div>
-
-                <div class="col-lg-6 order-1 order-lg-2">
-                    <img src="img/notebook.png" class="img-fluid" alt="Imagem ilustrativa do projeto">
-                </div>
-
-            </div>
+            <nav class="nav flex-column">
+                <a href="#dashboard-inicio" class="nav-link active">Visão geral</a>
+                <a href="#dashboard-indicadores" class="nav-link">Indicadores</a>
+                <a href="#dashboard-tabela" class="nav-link">Relatórios</a>
+                <a href="#dashboard-alertas" class="nav-link">Notificações</a>
+            </nav>
         </div>
-    </section>
 
-    <section class="conteudo py-5" id="servicos">
-        <div class="container">
+        <div class="dashboard-menu-rodape">
+            <span class="badge bg-info text-dark">Painel administrativo</span>
+        </div>
+    </aside>
 
-            <h2 class="text-center mb-4">Nossos serviços</h2>
+    <div class="pagina-conteudo">
 
-            <div class="row g-4">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <div class="container d-flex flex-column flex-lg-row align-items-lg-center">
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-primary align-self-start mb-2">Tecnologia</span>
-                            <h5 class="card-title">Desenvolvimento Web</h5>
-                            <p class="card-text">Criação de sites modernos utilizando tecnologias atuais de desenvolvimento.</p>
-                            <a href="#" class="btn btn-primary mt-auto">Saiba mais</a>
+                    <a class="navbar-brand" href="#">
+                        CodeWave
+                    </a>
+
+    
+                    <div class="navbar-collapse collapse show d-block d-lg-flex">
+                        <ul class="navbar-nav ms-auto flex-column flex-lg-row">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Início</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#sobre">Sobre</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#servicos">Serviços</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#contato">Contato</a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </div>
+            </nav>
+        </header>
+
+        <section class="hero" id="sobre">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6 order-2 order-lg-1">
+                        <h1>Transforme suas ideias em realidade</h1>
+
+                        <p>
+                            Conheça nossas soluções e descubra novas possibilidades
+                            para desenvolver seus projetos.
+                        </p>
+
+                        <a href="#sobre" class="btn btn-primary">Saiba mais</a>
+                        <a href="#servicos" class="btn btn-outline-primary">Conheça nossos serviços</a>
+
+                        <p class="d-block d-sm-none mt-4">
+                            Você está acessando pelo celular.
+                        </p>
+
+                        <p class="d-none d-sm-block d-md-none mt-4">
+                            Você está acessando por uma tela pequena.
+                        </p>
+
+                        <p class="d-none d-md-block d-lg-none mt-4">
+                            Você está acessando por um tablet.
+                        </p>
+
+                        <p class="d-none d-lg-block mt-4">
+                            Você está acessando por uma tela grande.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-6 order-1 order-lg-2">
+                        <img src="img/notebook.png" class="img-fluid" alt="Imagem ilustrativa do projeto">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="conteudo py-5" id="servicos">
+            <div class="container">
+
+                <h2 class="text-center mb-4">Nossos serviços</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-primary align-self-start mb-2">Tecnologia</span>
+                                <h5 class="card-title">Desenvolvimento Web</h5>
+                                <p class="card-text">Criação de sites modernos utilizando tecnologias atuais de desenvolvimento.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-info text-dark align-self-start mb-2">Design</span>
-                            <h5 class="card-title">Design Responsivo</h5>
-                            <p class="card-text">Adaptação de páginas para diferentes tamanhos de telas e dispositivos.</p>
-                            <a href="#" class="btn btn-secondary mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-info text-dark align-self-start mb-2">Design</span>
+                                <h5 class="card-title">Design Responsivo</h5>
+                                <p class="card-text">Adaptação de páginas para diferentes tamanhos de telas e dispositivos.</p>
+                                <a href="#" class="btn btn-secondary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-secondary align-self-start mb-2">Criatividade</span>
-                            <h5 class="card-title">Identidade Visual</h5>
-                            <p class="card-text">Desenvolvimento de elementos visuais para representar projetos e marcas.</p>
-                            <a href="#" class="btn btn-info mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-secondary align-self-start mb-2">Criatividade</span>
+                                <h5 class="card-title">Identidade Visual</h5>
+                                <p class="card-text">Desenvolvimento de elementos visuais para representar projetos e marcas.</p>
+                                <a href="#" class="btn btn-info mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-light text-dark align-self-start mb-2">Planejamento</span>
-                            <h5 class="card-title">Prototipagem</h5>
-                            <p class="card-text">Criação de modelos para visualizar e organizar a estrutura de um site.</p>
-                            <a href="#" class="btn btn-outline-primary mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-light text-dark align-self-start mb-2">Planejamento</span>
+                                <h5 class="card-title">Prototipagem</h5>
+                                <p class="card-text">Criação de modelos para visualizar e organizar a estrutura de um site.</p>
+                                <a href="#" class="btn btn-outline-primary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-primary align-self-start mb-2">Programação</span>
-                            <h5 class="card-title">HTML e CSS</h5>
-                            <p class="card-text">Estruturação e estilização de páginas utilizando HTML e CSS.</p>
-                            <a href="#" class="btn btn-primary mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-primary align-self-start mb-2">Programação</span>
+                                <h5 class="card-title">HTML e CSS</h5>
+                                <p class="card-text">Estruturação e estilização de páginas utilizando HTML e CSS.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-info text-dark align-self-start mb-2">Framework</span>
-                            <h5 class="card-title">Bootstrap</h5>
-                            <p class="card-text">Utilização de componentes e classes para agilizar a criação de interfaces.</p>
-                            <a href="#" class="btn btn-secondary mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-info text-dark align-self-start mb-2">Framework</span>
+                                <h5 class="card-title">Bootstrap</h5>
+                                <p class="card-text">Utilização de componentes e classes para agilizar a criação de interfaces.</p>
+                                <a href="#" class="btn btn-secondary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-secondary align-self-start mb-2">Interface</span>
-                            <h5 class="card-title">Experiência do Usuário</h5>
-                            <p class="card-text">Organização de interfaces para facilitar a navegação e o uso de páginas.</p>
-                            <a href="#" class="btn btn-info mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-secondary align-self-start mb-2">Interface</span>
+                                <h5 class="card-title">Experiência do Usuário</h5>
+                                <p class="card-text">Organização de interfaces para facilitar a navegação e o uso de páginas.</p>
+                                <a href="#" class="btn btn-info mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-light text-dark align-self-start mb-2">Organização</span>
-                            <h5 class="card-title">Arquitetura de Sites</h5>
-                            <p class="card-text">Planejamento da estrutura e da distribuição dos conteúdos de um site.</p>
-                            <a href="#" class="btn btn-outline-primary mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-light text-dark align-self-start mb-2">Organização</span>
+                                <h5 class="card-title">Arquitetura de Sites</h5>
+                                <p class="card-text">Planejamento da estrutura e da distribuição dos conteúdos de um site.</p>
+                                <a href="#" class="btn btn-outline-primary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-primary align-self-start mb-2">Qualidade</span>
-                            <h5 class="card-title">Testes de Interface</h5>
-                            <p class="card-text">Verificação da aparência e do funcionamento dos elementos de uma página.</p>
-                            <a href="#" class="btn btn-primary mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-primary align-self-start mb-2">Qualidade</span>
+                                <h5 class="card-title">Testes de Interface</h5>
+                                <p class="card-text">Verificação da aparência e do funcionamento dos elementos de uma página.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-info text-dark align-self-start mb-2">Otimização</span>
-                            <h5 class="card-title">Desempenho Web</h5>
-                            <p class="card-text">Melhoria da velocidade de carregamento e do desempenho de páginas.</p>
-                            <a href="#" class="btn btn-secondary mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-info text-dark align-self-start mb-2">Otimização</span>
+                                <h5 class="card-title">Desempenho Web</h5>
+                                <p class="card-text">Melhoria da velocidade de carregamento e do desempenho de páginas.</p>
+                                <a href="#" class="btn btn-secondary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-secondary align-self-start mb-2">Conteúdo</span>
-                            <h5 class="card-title">Criação de Conteúdo</h5>
-                            <p class="card-text">Organização de textos e informações para páginas digitais.</p>
-                            <a href="#" class="btn btn-info mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-secondary align-self-start mb-2">Conteúdo</span>
+                                <h5 class="card-title">Criação de Conteúdo</h5>
+                                <p class="card-text">Organização de textos e informações para páginas digitais.</p>
+                                <a href="#" class="btn btn-info mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="col-12 col-md-6 col-lg-3">
-                    <div class="card h-100 d-flex flex-column">
-                        <div class="card-body d-flex flex-column">
-                            <span class="badge bg-light text-dark align-self-start mb-2">Acessibilidade</span>
-                            <h5 class="card-title">Acessibilidade Web</h5>
-                            <p class="card-text">Aplicação de práticas que tornam os sites mais acessíveis para diferentes usuários.</p>
-                            <a href="#" class="btn btn-outline-primary mt-auto">Saiba mais</a>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card h-100 d-flex flex-column">
+                            <div class="card-body d-flex flex-column">
+                                <span class="badge bg-light text-dark align-self-start mb-2">Acessibilidade</span>
+                                <h5 class="card-title">Acessibilidade Web</h5>
+                                <p class="card-text">Aplicação de práticas que tornam os sites mais acessíveis para diferentes usuários.</p>
+                                <a href="#" class="btn btn-outline-primary mt-auto">Saiba mais</a>
+                            </div>
                         </div>
                     </div>
+
                 </div>
+            </div>
+        </section>
+
+        <section class="tabela py-5">
+            <div class="container">
+
+                <h2 class="text-center mb-4">Informações dos serviços</h2>
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+
+                        <thead class="table-dark">
+                            <tr>
+                                <th><i class="bi bi-laptop me-2"></i>Serviço</th>
+                                <th><i class="bi bi-grid me-2"></i>Categoria</th>
+                                <th><i class="bi bi-card-text me-2"></i>Descrição</th>
+                                <th><i class="bi bi-check-circle me-2"></i>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Desenvolvimento Web</td>
+                                <td>Tecnologia</td>
+                                <td>Criação de sites e páginas.</td>
+                                <td>
+                                    <span class="badge bg-info text-dark">
+                                        <i class="bi bi-check-circle-fill me-1"></i>Disponível
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Design Responsivo</td>
+                                <td>Design</td>
+                                <td>Adaptação para diferentes telas.</td>
+                                <td>
+                                    <span class="badge bg-info text-dark">
+                                        <i class="bi bi-check-circle-fill me-1"></i>Disponível
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Identidade Visual</td>
+                                <td>Criatividade</td>
+                                <td>Criação de elementos visuais.</td>
+                                <td>
+                                    <span class="badge bg-secondary">
+                                        <i class="bi bi-clock-fill me-1"></i>Em andamento
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Prototipagem</td>
+                                <td>Planejamento</td>
+                                <td>Organização de modelos de páginas.</td>
+                                <td>
+                                    <span class="badge bg-info text-dark">
+                                        <i class="bi bi-check-circle-fill me-1"></i>Disponível
+                                    </span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="formularios py-5">
+            <div class="container">
+
+                <h2 class="mb-4">Formulário de cadastro</h2>
+
+                <form>
+
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome completo</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Digite seu nome">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail">
+                        <div class="form-text">Informe um e-mail válido.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="senha" class="form-label">Senha</label>
+                        <input type="password" class="form-control" id="senha" placeholder="Crie uma senha">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="telefone" class="form-label">Telefone</label>
+                        <div class="input-group">
+                            <span class="input-group-text">+55</span>
+                            <input type="tel" class="form-control" id="telefone" placeholder="(00) 00000-0000">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="curso" class="form-label">Área de interesse</label>
+                        <select class="form-select" id="curso">
+                            <option selected disabled>Selecione uma opção</option>
+                            <option>Desenvolvimento Web</option>
+                            <option>Design</option>
+                            <option>Programação</option>
+                            <option>UX e UI</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Nível de conhecimento</label>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="nivel" id="iniciante">
+                            <label class="form-check-label" for="iniciante">Iniciante</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="nivel" id="intermediario">
+                            <label class="form-check-label" for="intermediario">Intermediário</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="nivel" id="avancado">
+                            <label class="form-check-label" for="avancado">Avançado</label>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="termos">
+                            <label class="form-check-label" for="termos">
+                                Aceito os termos e condições.
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="usuario" class="form-label">Nome de usuário</label>
+                        <input type="text" class="form-control" id="usuario" placeholder="Digite seu nome de usuário" minlength="3" required>
+                        <div class="valid-feedback">Campo preenchido corretamente!</div>
+                        <div class="invalid-feedback">Digite um nome de usuário com pelo menos 3 caracteres.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="codigo" class="form-label">Código de acesso</label>
+                        <input type="text" class="form-control" id="codigo" placeholder="Digite seu código de acesso" minlength="6" required>
+                        <div class="valid-feedback">Código preenchido corretamente!</div>
+                        <div class="invalid-feedback">Digite um código com pelo menos 6 caracteres.</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Cadastrar</button>
+
+                </form>
+
+                <h2 class="mt-5 mb-4" id="contato">Formulário de contato</h2>
+
+                <form>
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <label for="contato-nome" class="form-label">Nome</label>
+                            <input type="text" class="form-control" id="contato-nome" placeholder="Digite seu nome">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="contato-email" class="form-label">E-mail</label>
+                            <input type="email" class="form-control" id="contato-email" placeholder="Digite seu e-mail">
+                        </div>
+
+                        <div class="col-12">
+                            <label for="assunto" class="form-label">Assunto</label>
+                            <input type="text" class="form-control" id="assunto" placeholder="Digite o assunto">
+                        </div>
+
+                        <div class="col-12">
+                            <label for="mensagem" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+                        </div>
+
+                    </div>
+                </form>
 
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="tabela py-5">
-        <div class="container">
-
-            <h2 class="text-center mb-4">Informações dos serviços</h2>
-
-            <div class="table-responsive">
-
-                <table class="table table-striped table-hover">
-
-                    <thead class="table-dark">
-                        <tr>
-                            <th><i class="bi bi-laptop me-2"></i>Serviço</th>
-                            <th><i class="bi bi-grid me-2"></i>Categoria</th>
-                            <th><i class="bi bi-card-text me-2"></i>Descrição</th>
-                            <th><i class="bi bi-check-circle me-2"></i>Status</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-                        <tr>
-                            <td>Desenvolvimento Web</td>
-                            <td>Tecnologia</td>
-                            <td>Criação de sites e páginas.</td>
-                            <td>
-                                <span class="badge bg-info text-dark">
-                                    <i class="bi bi-check-circle-fill me-1"></i>Disponível
-                                </span>
-                            </td>
-                        </tr>
-
-                        <tr>
-                            <td>Design Responsivo</td>
-                            <td>Design</td>
-                            <td>Adaptação para diferentes telas.</td>
-                            <td>
-                                <span class="badge bg-info text-dark">
-                                    <i class="bi bi-check-circle-fill me-1"></i>Disponível
-                                </span>
-                            </td>
-                        </tr>
-
-                        <tr>
-                            <td>Identidade Visual</td>
-                            <td>Criatividade</td>
-                            <td>Criação de elementos visuais.</td>
-                            <td>
-                                <span class="badge bg-secondary">
-                                    <i class="bi bi-clock-fill me-1"></i>Em andamento
-                                </span>
-                            </td>
-                        </tr>
-
-                        <tr>
-                            <td>Prototipagem</td>
-                            <td>Planejamento</td>
-                            <td>Organização de modelos de páginas.</td>
-                            <td>
-                                <span class="badge bg-info text-dark">
-                                    <i class="bi bi-check-circle-fill me-1"></i>Disponível
-                                </span>
-                            </td>
-                        </tr>
-
-                    </tbody>
-
-                </table>
-
-            </div>
-        </div>
-    </section>
-
-    <section class="formularios py-5">
-        <div class="container">
-
-            <h2 class="mb-4">Formulário de cadastro</h2>
-
-            <form>
-
-                <div class="mb-3">
-                    <label for="nome" class="form-label">Nome completo</label>
-                    <input type="text" class="form-control" id="nome" placeholder="Digite seu nome">
-                </div>
-
-                <div class="mb-3">
-                    <label for="email" class="form-label">E-mail</label>
-                    <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail">
-                    <div class="form-text">Informe um e-mail válido.</div>
-                </div>
-
-                <div class="mb-3">
-                    <label for="senha" class="form-label">Senha</label>
-                    <input type="password" class="form-control" id="senha" placeholder="Crie uma senha">
-                </div>
-
-                <div class="mb-3">
-                    <label for="telefone" class="form-label">Telefone</label>
-                    <div class="input-group">
-                        <span class="input-group-text">+55</span>
-                        <input type="tel" class="form-control" id="telefone" placeholder="(00) 00000-0000">
-                    </div>
-                </div>
-
-                <div class="mb-3">
-                    <label for="curso" class="form-label">Área de interesse</label>
-                    <select class="form-select" id="curso">
-                        <option selected disabled>Selecione uma opção</option>
-                        <option>Desenvolvimento Web</option>
-                        <option>Design</option>
-                        <option>Programação</option>
-                        <option>UX e UI</option>
-                    </select>
-                </div>
-
-                <div class="mb-3">
-                    <label class="form-label">Nível de conhecimento</label>
-
-                    <div class="form-check">
-                        <input class="form-check-input" type="radio" name="nivel" id="iniciante">
-                        <label class="form-check-label" for="iniciante">Iniciante</label>
-                    </div>
-
-                    <div class="form-check">
-                        <input class="form-check-input" type="radio" name="nivel" id="intermediario">
-                        <label class="form-check-label" for="intermediario">Intermediário</label>
-                    </div>
-
-                    <div class="form-check">
-                        <input class="form-check-input" type="radio" name="nivel" id="avancado">
-                        <label class="form-check-label" for="avancado">Avançado</label>
-                    </div>
-                </div>
-
-                <div class="mb-3">
-                    <div class="form-check">
-                        <input class="form-check-input" type="checkbox" id="termos">
-                        <label class="form-check-label" for="termos">
-                            Aceito os termos e condições.
-                        </label>
-                    </div>
-                </div>
-
-                <div class="mb-3">
-                    <label for="usuario" class="form-label">Nome de usuário</label>
-                    <input type="text" class="form-control is-valid" id="usuario" value="usuario123">
-                    <div class="valid-feedback">Campo preenchido corretamente!</div>
-                </div>
-
-                <div class="mb-3">
-                    <label for="codigo" class="form-label">Código de acesso</label>
-                    <input type="text" class="form-control is-invalid" id="codigo">
-                    <div class="invalid-feedback">Este campo precisa ser preenchido.</div>
-                </div>
-
-                <button type="submit" class="btn btn-primary">Cadastrar</button>
-
-            </form>
-
-            <h2 class="mt-5 mb-4" id="contato">Formulário de contato</h2>
-
-            <form>
-                <div class="row g-3">
-
-                    <div class="col-md-6">
-                        <label for="contato-nome" class="form-label">Nome</label>
-                        <input type="text" class="form-control" id="contato-nome" placeholder="Digite seu nome">
-                    </div>
-
-                    <div class="col-md-6">
-                        <label for="contato-email" class="form-label">E-mail</label>
-                        <input type="email" class="form-control" id="contato-email" placeholder="Digite seu e-mail">
-                    </div>
-
-                    <div class="col-12">
-                        <label for="assunto" class="form-label">Assunto</label>
-                        <input type="text" class="form-control" id="assunto" placeholder="Digite o assunto">
-                    </div>
-
-                    <div class="col-12">
-                        <label for="mensagem" class="form-label">Mensagem</label>
-                        <textarea class="form-control" id="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
-                    </div>
-
-                    <div class="col-12">
-                        <button type="submit" class="btn btn-primary">Enviar mensagem</button>
-                    </div>
-
-                </div>
-            </form>
-
-        </div>
-    </section>
-
-    <div class="container py-4 text-center">
-        <label for="modal-principal" class="btn btn-secondary">
-            Abrir modal
-        </label>
-    </div>
-
-    <input type="checkbox" id="modal-principal" class="controle-modal">
-
-    <div class="modal-fundo position-fixed top-0 start-0 w-100 h-100 justify-content-center align-items-center">
-
-        <div class="modal-conteudo bg-white p-4 rounded-4 shadow">
-
-            <div class="d-flex justify-content-between align-items-center mb-3">
-                <h2>Bem-vindo ao nosso projeto!</h2>
-
-                <label for="modal-principal" class="botao-fechar">
-                    &times;
-                </label>
-            </div>
-
-            <p>
-                Conheça nossos serviços e descubra como podemos ajudar
-                no desenvolvimento dos seus projetos.
-            </p>
-
-            <label for="modal-principal" class="btn btn-primary">
-                Entendi
+        <div class="container py-4 text-center">
+            <label for="modal-principal" class="btn btn-secondary">
+                Abrir modal
             </label>
-
         </div>
 
-    </div>
+        <input type="checkbox" id="modal-principal" class="controle-modal">
 
-    <section class="dashboard py-5">
-        <div class="container-fluid">
-            <div class="dashboard-layout">
+        <div class="modal-fundo position-fixed top-0 start-0 w-100 h-100 justify-content-center align-items-center">
 
-                <aside class="dashboard-menu">
-                    <div class="dashboard-menu-conteudo">
-                        <h2>Painel</h2>
+            <div class="modal-conteudo bg-white p-4 rounded-4 shadow">
 
-                        <nav class="nav flex-column">
-                            <a href="#dashboard-inicio" class="nav-link active">Visão geral</a>
-                            <a href="#dashboard-indicadores" class="nav-link">Indicadores</a>
-                            <a href="#dashboard-tabela" class="nav-link">Relatórios</a>
-                            <a href="#dashboard-alertas" class="nav-link">Notificações</a>
-                        </nav>
-                    </div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2>Bem-vindo ao nosso projeto!</h2>
 
-                    <div class="dashboard-menu-rodape">
-                        <span class="badge bg-info text-dark">Painel administrativo</span>
-                    </div>
-                </aside>
+                    <label for="modal-principal" class="botao-fechar">
+                        &times;
+                    </label>
+                </div>
 
-                <main class="dashboard-conteudo" id="dashboard-inicio">
+                <p>
+                    Conheça nossos serviços e descubra como podemos ajudar
+                    no desenvolvimento dos seus projetos.
+                </p>
 
-                    <div class="dashboard-cabecalho">
-                        <div>
-                            <h1>Dashboard</h1>
-                            <p>Acompanhe os principais dados do projeto.</p>
-                        </div>
+                <label for="modal-principal" class="btn btn-primary">
+                    Entendi
+                </label>
 
-                        <span class="badge bg-primary">Visão geral</span>
-                    </div>
-
-                    <section id="dashboard-indicadores">
-                        <h2 class="dashboard-titulo">Indicadores</h2>
-
-                        <div class="row g-4">
-
-                            <div class="col-12 col-sm-6 col-xl-3">
-                                <div class="dashboard-card">
-                                    <span class="badge bg-primary">Projetos</span>
-                                    <h3>128</h3>
-                                    <p>Projetos cadastrados</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12 col-sm-6 col-xl-3">
-                                <div class="dashboard-card">
-                                    <span class="badge bg-info text-dark">Usuários</span>
-                                    <h3>856</h3>
-                                    <p>Usuários registrados</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12 col-sm-6 col-xl-3">
-                                <div class="dashboard-card">
-                                    <span class="badge bg-secondary">Serviços</span>
-                                    <h3>42</h3>
-                                    <p>Serviços disponíveis</p>
-                                </div>
-                            </div>
-
-                            <div class="col-12 col-sm-6 col-xl-3">
-                                <div class="dashboard-card">
-                                    <span class="badge bg-light text-dark">Relatórios</span>
-                                    <h3>64</h3>
-                                    <p>Relatórios gerados</p>
-                                </div>
-                            </div>
-
-                        </div>
-                    </section>
-
-                    <section class="dashboard-tabela mt-5" id="dashboard-tabela">
-                        <h2 class="dashboard-titulo">Atividades recentes</h2>
-
-                        <div class="table-responsive">
-                            <table class="table table-striped table-hover">
-                                <thead class="table-dark">
-                                    <tr>
-                                        <th>Atividade</th>
-                                        <th>Responsável</th>
-                                        <th>Data</th>
-                                        <th>Status</th>
-                                    </tr>
-                                </thead>
-
-                                <tbody>
-                                    <tr>
-                                        <td>Desenvolvimento Web</td>
-                                        <td>Ana Souza</td>
-                                        <td>05/12/2026</td>
-                                        <td><span class="badge bg-info text-dark">Concluído</span></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>Design Responsivo</td>
-                                        <td>João Silva</td>
-                                        <td>06/12/2026</td>
-                                        <td><span class="badge bg-secondary">Em andamento</span></td>
-                                    </tr>
-
-                                    <tr>
-                                        <td>Prototipagem</td>
-                                        <td>Maria Santos</td>
-                                        <td>07/12/2026</td>
-                                        <td><span class="badge bg-primary">Pendente</span></td>
-                                    </tr>
-
-                                </tbody>
-                            </table>
-                        </div>
-                    </section>
-
-                    <section class="dashboard-alertas mt-5" id="dashboard-alertas">
-                        <h2 class="dashboard-titulo">Notificações</h2>
-
-                        <div class="alert alert-primary" role="alert">
-                            Existem novos projetos cadastrados no painel.
-                        </div>
-
-                        <div class="alert alert-info" role="alert">
-                            Os relatórios estão atualizados.
-                        </div>
-
-                        <div class="alert alert-secondary" role="alert">
-                            Há atividades aguardando acompanhamento.
-                        </div>
-                    </section>
-
-                </main>
             </div>
         </div>
-    </section>
+
+        <section class="dashboard py-5">
+            <div class="container-fluid">
+
+                <div class="dashboard-layout">
+
+                    <main class="dashboard-conteudo" id="dashboard-inicio">
+
+                        <div class="dashboard-cabecalho">
+                            <div>
+                                <h1>Dashboard</h1>
+                                <p>Acompanhe os principais dados do projeto.</p>
+                            </div>
+
+                            <span class="badge bg-primary">Visão geral</span>
+                        </div>
+
+                        <section id="dashboard-indicadores">
+                            <h2 class="dashboard-titulo">Indicadores</h2>
+
+                            <div class="row g-4">
+
+                                <div class="col-12 col-sm-6 col-xl-3">
+                                    <div class="dashboard-card">
+                                        <span class="badge bg-primary">Projetos</span>
+                                        <h3>128</h3>
+                                        <p>Projetos cadastrados</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-sm-6 col-xl-3">
+                                    <div class="dashboard-card">
+                                        <span class="badge bg-info text-dark">Usuários</span>
+                                        <h3>856</h3>
+                                        <p>Usuários registrados</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-sm-6 col-xl-3">
+                                    <div class="dashboard-card">
+                                        <span class="badge bg-secondary">Serviços</span>
+                                        <h3>42</h3>
+                                        <p>Serviços disponíveis</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-sm-6 col-xl-3">
+                                    <div class="dashboard-card">
+                                        <span class="badge bg-light text-dark">Relatórios</span>
+                                        <h3>64</h3>
+                                        <p>Relatórios gerados</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </section>
+
+                        <section class="dashboard-tabela mt-5" id="dashboard-tabela">
+                            <h2 class="dashboard-titulo">Atividades recentes</h2>
+
+                            <div class="table-responsive">
+                                <table class="table table-striped table-hover">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th>Atividade</th>
+                                            <th>Responsável</th>
+                                            <th>Data</th>
+                                            <th>Status</th>
+                                        </tr>
+                                    </thead>
+
+                                    <tbody>
+                                        <tr>
+                                            <td>Desenvolvimento Web</td>
+                                            <td>Ana Souza</td>
+                                            <td>05/12/2026</td>
+                                            <td><span class="badge bg-info text-dark">Concluído</span></td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Design Responsivo</td>
+                                            <td>João Silva</td>
+                                            <td>06/12/2026</td>
+                                            <td><span class="badge bg-secondary">Em andamento</span></td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Prototipagem</td>
+                                            <td>Maria Santos</td>
+                                            <td>07/12/2026</td>
+                                            <td><span class="badge bg-primary">Pendente</span></td>
+                                        </tr>
+
+                                    </tbody>
+                                </table>
+                            </div>
+                        </section>
+
+                        <section class="dashboard-alertas mt-5" id="dashboard-alertas">
+                            <h2 class="dashboard-titulo">Notificações</h2>
+
+                            <div class="alert alert-primary" role="alert">
+                                Existem novos projetos cadastrados no painel.
+                            </div>
+
+                            <div class="alert alert-info" role="alert">
+                                Os relatórios estão atualizados.
+                            </div>
+
+                            <div class="alert alert-secondary" role="alert">
+                                Há atividades aguardando acompanhamento.
+                            </div>
+                        </section>
+
+                    </main>
+                </div>
+            </div>
+        </section>
+
+    </div>
 
 </body>
 
