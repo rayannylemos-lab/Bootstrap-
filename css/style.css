@@ -673,6 +673,24 @@ header {
 }
 
 #codigo:not(:placeholder-shown):invalid {
+ 
     border-color: #dc3545;
 }
+ 
+/* Menu superior */
+body:has(#inicio:target) a[href="#inicio"],
+body:has(#sobre:target) a[href="#sobre"],
+body:has(#servicos:target) a[href="#servicos"],
+body:has(#contato:target) a[href="#contato"] {
+    color: white;
+    border-bottom: 3px solid #ffcc00;
+}
 
+/* Menu do painel */
+body:has(#dashboard-inicio:target) a[href="#dashboard-inicio"],
+body:has(#dashboard-indicadores:target) a[href="#dashboard-indicadores"],
+body:has(#dashboard-tabela:target) a[href="#dashboard-tabela"],
+body:has(#dashboard-alertas:target) a[href="#dashboard-alertas"] {
+    color: white;
+    border-bottom: 3px solid #ffcc00;
+}
